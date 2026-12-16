@@ -1,0 +1,10 @@
+{
+	"id": "DarkMode-DcauazinXD",
+	"name": "Dark Mode by DcauazinXD",
+	"version": "1.0.0",
+	"author": "DcauazinXD, Claude AI",
+	"url": "https://github.com/Dcauazinxd/GDT-DarkMode",
+	"description": "Replaces the cream background with a starry sky and adds a dark theme to the interface. F7 toggles the theme, F8 inspects UI elements.",
+	"image": "image.png",
+	"main": "./main.js"
+}
